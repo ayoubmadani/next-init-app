@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Hello world!"
+  },
+  "Auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email Address",
+    "password": "Password",
+    "signIn": "Sign In",
+    "signInGoogle": "Sign in with Google",
+    "noAccount": "Don't have an account?",
+    "welcomeBack": "Welcome Back",
+    "enterDetails": "Please enter your details to sign in.",
+    "name": "Full Name",
+    "createAccount": "Create Account",
+    "alreadyHaveAccount": "Already have an account?",
+    "enterRegisterDetails": "Create your account to get started."
+  }
+}
